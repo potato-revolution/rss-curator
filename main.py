@@ -24,6 +24,9 @@ ROOT = Path(__file__).resolve().parent
 # ---- 設定(環境変数で上書き可能) ----
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+# メインモデルが混雑(503)やレート制限で使えないとき、代わりに試す軽量モデル。
+# 空文字にするとフォールバックしない。
+GEMINI_FALLBACK_MODEL = os.environ.get("GEMINI_FALLBACK_MODEL", "gemini-flash-lite-latest")
 SLACK_WEBHOOK_URL = os.environ.get("SLACK_WEBHOOK_URL", "")
 STATE_FILE = Path(os.environ.get("STATE_FILE", str(ROOT / "state-data" / "processed.json")))
 FEEDS_FILE = Path(os.environ.get("FEEDS_FILE", str(ROOT / "feeds.yaml")))
@@ -69,8 +72,8 @@ class RateLimited(Exception):
 
 # ---------------------------------------------------------------- Gemini
 
-def gemini_generate(prompt: str, schema: dict) -> dict:
-    """Gemini APIを構造化出力(JSON)で呼ぶ。429/5xxは指数バックオフでリトライ。"""
+def _call_model(model: str, prompt: str, schema: dict, attempts: int = 3) -> dict:
+    """指定モデルでGemini APIを構造化出力(JSON)で呼ぶ。429/5xxは指数バックオフでリトライ。"""
     body = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -79,19 +82,19 @@ def gemini_generate(prompt: str, schema: dict) -> dict:
             "responseSchema": schema,
         },
     }
-    url = GEMINI_URL.format(model=GEMINI_MODEL)
+    url = GEMINI_URL.format(model=model)
     headers = {"x-goog-api-key": GEMINI_API_KEY}
     last_err = None
-    for attempt in range(5):
+    for attempt in range(attempts):
         try:
             resp = requests.post(url, headers=headers, json=body, timeout=120)
         except requests.RequestException as e:
             last_err = e
-            time.sleep(min(60, 5 * 2**attempt))
+            time.sleep(min(45, 5 * 2**attempt))
             continue
         if resp.status_code == 429 or resp.status_code >= 500:
             last_err = RuntimeError(f"HTTP {resp.status_code}: {resp.text[:300]}")
-            time.sleep(min(60, 5 * 2**attempt))
+            time.sleep(min(45, 5 * 2**attempt))
             continue
         resp.raise_for_status()
         data = resp.json()
@@ -100,7 +103,23 @@ def gemini_generate(prompt: str, schema: dict) -> dict:
             return json.loads(text)
         except (KeyError, IndexError, json.JSONDecodeError) as e:
             raise RuntimeError(f"Geminiの応答を解釈できません: {e}: {str(data)[:500]}")
-    raise RateLimited(f"リトライ上限に達しました: {last_err}")
+    raise RateLimited(f"リトライ上限に達しました({model}): {last_err}")
+
+
+def gemini_generate(prompt: str, schema: dict) -> dict:
+    """メインモデルで試し、混雑やレート制限が続いたらフォールバックモデルに切り替える。"""
+    models = [GEMINI_MODEL]
+    if GEMINI_FALLBACK_MODEL and GEMINI_FALLBACK_MODEL != GEMINI_MODEL:
+        models.append(GEMINI_FALLBACK_MODEL)
+    last_err = None
+    for i, model in enumerate(models):
+        try:
+            return _call_model(model, prompt, schema)
+        except RateLimited as e:
+            last_err = e
+            if i + 1 < len(models):
+                print(f"    {model} が応答しないため {models[i + 1]} に切り替えます")
+    raise last_err
 
 
 def judge(criteria: str, title: str, body_md: str) -> tuple[float, str]:

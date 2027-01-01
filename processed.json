@@ -32,6 +32,10 @@
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285880+00:00"
   },
+  "https://gigazine.net/news/20261229-tools-for-a-golden-library/": {
+   "skipped": "too_old",
+   "ts": "2027-01-01T18:04:08.304560+00:00"
+  },
   "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285861+00:00"
@@ -100,6 +104,10 @@
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285858+00:00"
   },
+  "https://note.com/qantasmz/n/n49dba30f0d92": {
+   "skipped": "too_old",
+   "ts": "2027-01-01T18:04:08.304525+00:00"
+  },
   "https://note.com/suthio/n/n19184f0b19e5": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285859+00:00"
@@ -120,6 +128,10 @@
    "score": 1.9,
    "ts": "2027-01-01T13:07:06.594808+00:00"
   },
+  "https://qiita.com/Yuuki-lab/items/27ccc7fde367ce1c4d63": {
+   "score": 0.15,
+   "ts": "2027-01-01T18:06:46.319275+00:00"
+  },
   "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285846+00:00"
@@ -128,6 +140,14 @@
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285882+00:00"
   },
+  "https://qiita.com/mrmrmr/items/1a2dd63821c7f9ee9325": {
+   "score": 0.01,
+   "ts": "2027-01-01T18:05:53.757024+00:00"
+  },
+  "https://qiita.com/murzim/items/d66908ce459058c8df6c": {
+   "score": 1.75,
+   "ts": "2027-01-01T18:08:02.476024+00:00"
+  },
   "https://qiita.com/piijey/items/5e60a15028b305d2f285": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285885+00:00"
@@ -135,6 +155,10 @@
   "https://qiita.com/poruruba/items/34ba8dc27a8dc79b8d35": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285889+00:00"
+  },
+  "https://qiita.com/r3dtuxedo/items/2e4a8b31cd3629dcbffd": {
+   "score": 1.25,
+   "ts": "2027-01-01T18:07:02.313083+00:00"
   },
   "https://realsound.jp/tech/2026/12/post-2628606.html": {
    "seeded": true,
@@ -147,6 +171,10 @@
   "https://www.docker.com/ja-jp/blog/best-tools-claude-code/": {
    "score": 1.75,
    "ts": "2027-01-01T13:42:30.131892+00:00"
+  },
+  "https://www.watch.impress.co.jp/docs/news/2168731.html": {
+   "skipped": "too_old",
+   "ts": "2027-01-01T18:04:08.304553+00:00"
   },
   "https://www.yutorism.jp/entry/HatenaStarRanking2026": {
    "seeded": true,
@@ -168,9 +196,17 @@
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285745+00:00"
   },
+  "https://zenn.dev/ai_practitioner/articles/5064c96acef682": {
+   "score": 1.65,
+   "ts": "2027-01-01T18:45:31.649897+00:00"
+  },
   "https://zenn.dev/aidocs/articles/6b8948e949556b": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285807+00:00"
+  },
+  "https://zenn.dev/aiinfralab/articles/7580bd822094dd": {
+   "score": 1.55,
+   "ts": "2027-01-01T18:44:03.092592+00:00"
   },
   "https://zenn.dev/aiwyl/articles/0368782a73d117": {
    "seeded": true,
@@ -184,13 +220,29 @@
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285726+00:00"
   },
+  "https://zenn.dev/bambampurin/articles/2026-10-06-market-daily": {
+   "score": 0.0,
+   "ts": "2027-01-01T18:10:18.858459+00:00"
+  },
+  "https://zenn.dev/bartomo/articles/langlands-openai-math-55": {
+   "score": 1.75,
+   "ts": "2027-01-01T18:09:31.990688+00:00"
+  },
   "https://zenn.dev/betteraitools/articles/91492e29c9d91a": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285801+00:00"
   },
+  "https://zenn.dev/bujuantools/articles/510caed70c4dfb": {
+   "score": 1.75,
+   "ts": "2027-01-01T18:24:20.987902+00:00"
+  },
   "https://zenn.dev/bull/articles/github-username-pr-metrics": {
    "score": 1.6,
    "ts": "2027-01-01T13:21:24.794389+00:00"
+  },
+  "https://zenn.dev/bur/articles/ai-understanding-debt-dikuw": {
+   "score": 0.3,
+   "ts": "2027-01-01T18:13:53.077950+00:00"
   },
   "https://zenn.dev/caplogue/articles/eb74f481f0c7c1": {
    "seeded": true,
@@ -200,9 +252,29 @@
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285762+00:00"
   },
+  "https://zenn.dev/chouakira/articles/debagu-game-found-its-core": {
+   "score": 0.2,
+   "ts": "2027-01-01T18:14:39.391019+00:00"
+  },
   "https://zenn.dev/codetech/articles/cb37cd6bfef590": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285815+00:00"
+  },
+  "https://zenn.dev/df_blogger/articles/daemon-error-masking-ai-response-quota-trap": {
+   "score": 1.65,
+   "ts": "2027-01-01T18:12:18.956425+00:00"
+  },
+  "https://zenn.dev/dsvislab/articles/rag-explained": {
+   "score": 0.3,
+   "ts": "2027-01-01T18:38:05.477979+00:00"
+  },
+  "https://zenn.dev/dt6m6t9/articles/llm-attention-qkv": {
+   "score": 1.65,
+   "ts": "2027-01-01T18:34:19.266871+00:00"
+  },
+  "https://zenn.dev/dt6m6t9/articles/llm-attention-qkv-calculation": {
+   "score": 1.1,
+   "ts": "2027-01-01T18:35:03.044813+00:00"
   },
   "https://zenn.dev/dungsilpapa/articles/cc444c9d114bd9": {
    "seeded": true,
@@ -220,9 +292,21 @@
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285743+00:00"
   },
+  "https://zenn.dev/frb_tamasub/articles/frb-useless-ai-lab-04": {
+   "score": 0.05,
+   "ts": "2027-01-01T18:33:33.137084+00:00"
+  },
+  "https://zenn.dev/genhiroko/articles/ai-selfhost-for-beginners": {
+   "score": 0.05,
+   "ts": "2027-01-01T18:44:46.780433+00:00"
+  },
   "https://zenn.dev/geocheck_tech/articles/geocheck-vol3": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285770+00:00"
+  },
+  "https://zenn.dev/hakaba_channel/articles/2965c877a8e7d2": {
+   "score": 1.75,
+   "ts": "2027-01-01T18:47:01.407352+00:00"
   },
   "https://zenn.dev/haluyuki/articles/c4b61e7c312cf6": {
    "seeded": true,
@@ -231,6 +315,10 @@
   "https://zenn.dev/haluyuki/articles/dots-duet-slack-20261231": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285741+00:00"
+  },
+  "https://zenn.dev/harkbox/articles/ca104499fda445": {
+   "score": 1.65,
+   "ts": "2027-01-01T18:38:48.875993+00:00"
   },
   "https://zenn.dev/hatarakanai_ken/articles/aipw-weekly-20261231": {
    "seeded": true,
@@ -256,9 +344,17 @@
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285854+00:00"
   },
+  "https://zenn.dev/hushed_lantern/articles/19c59ba17018e2": {
+   "score": 1.55,
+   "ts": "2027-01-01T18:37:13.757778+00:00"
+  },
   "https://zenn.dev/hxbot_mercywang/articles/99b00482e5f89c": {
    "score": 1.75,
    "ts": "2027-01-01T13:31:43.958655+00:00"
+  },
+  "https://zenn.dev/irisworlds/articles/16a843402298ed": {
+   "score": 0.15,
+   "ts": "2027-01-01T18:19:09.517437+00:00"
   },
   "https://zenn.dev/irisworlds/articles/5974eaa956fd46": {
    "seeded": true,
@@ -271,6 +367,22 @@
   "https://zenn.dev/itoken_lab/articles/ai-explaining-with-analogies": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285749+00:00"
+  },
+  "https://zenn.dev/itoken_lab/articles/ai-prioritizing-overfull-plan": {
+   "score": 1.9,
+   "ts": "2027-01-01T18:31:18.226551+00:00"
+  },
+  "https://zenn.dev/jamaknara/articles/f400e8d189aad3": {
+   "score": 1.65,
+   "ts": "2027-01-01T18:15:24.304264+00:00"
+  },
+  "https://zenn.dev/kei013144/articles/648fc54547c955": {
+   "score": 1.9,
+   "ts": "2027-01-01T18:26:44.451832+00:00"
+  },
+  "https://zenn.dev/kensaurus/articles/d6e30b5ced99bc": {
+   "score": 1.95,
+   "ts": "2027-01-01T18:32:47.307898+00:00"
   },
   "https://zenn.dev/kensho_ya/articles/fh-macro-sendstring-tcp-cr-manual-conflict": {
    "score": 1.9,
@@ -300,6 +412,14 @@
    "score": 2.0,
    "ts": "2027-01-01T13:22:57.285052+00:00"
   },
+  "https://zenn.dev/laiken/articles/20270101-can-humanity-brake-ai": {
+   "score": 0.05,
+   "ts": "2027-01-01T18:43:17.241091+00:00"
+  },
+  "https://zenn.dev/lecto/articles/23a4739092928c": {
+   "score": 1.75,
+   "ts": "2027-01-01T18:18:23.773659+00:00"
+  },
   "https://zenn.dev/localai_lab/articles/strata-qwen4-35b-a3b-rtx4050-laptop-6gb": {
    "score": 1.65,
    "ts": "2027-01-01T13:40:51.976077+00:00"
@@ -312,6 +432,10 @@
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285730+00:00"
   },
+  "https://zenn.dev/masayan1126/articles/claude-code-design-codex-review": {
+   "score": 1.75,
+   "ts": "2027-01-01T18:16:56.990926+00:00"
+  },
   "https://zenn.dev/masayan1126/books/ai-evals-promptfoo-guide": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285803+00:00"
@@ -319,6 +443,10 @@
   "https://zenn.dev/matsushima_a/articles/day-092-reverse-api-engineer-hidden-api": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285793+00:00"
+  },
+  "https://zenn.dev/matt_cheegyuu/articles/4c24307b20158f": {
+   "score": 1.75,
+   "ts": "2027-01-01T18:41:46.111464+00:00"
   },
   "https://zenn.dev/maura/articles/bfb40573952be3": {
    "seeded": true,
@@ -336,6 +464,10 @@
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285791+00:00"
   },
+  "https://zenn.dev/mokudesignworks/articles/ai-phone-support-metrics": {
+   "score": 0.15,
+   "ts": "2027-01-01T18:13:02.610449+00:00"
+  },
   "https://zenn.dev/mokudesignworks/articles/hr-saas-ai-rule-checks": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285785+00:00"
@@ -343,6 +475,10 @@
   "https://zenn.dev/neoai/articles/2832d92c146f4b": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285809+00:00"
+  },
+  "https://zenn.dev/neuralalpha/articles/ai-first-step-2027": {
+   "score": 0.9,
+   "ts": "2027-01-01T18:25:12.975667+00:00"
   },
   "https://zenn.dev/nishimochi/articles/3c53e5e955cf1c": {
    "seeded": true,
@@ -368,13 +504,25 @@
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285855+00:00"
   },
+  "https://zenn.dev/papapan/articles/f10ac4c7ca3134": {
+   "score": 1.75,
+   "ts": "2027-01-01T18:20:39.100083+00:00"
+  },
   "https://zenn.dev/paxdare_labo/articles/ai-shopping-recommendation-share": {
    "score": 1.65,
    "ts": "2027-01-01T13:15:04.947952+00:00"
   },
+  "https://zenn.dev/pdfractal/articles/f3f7b97356d671": {
+   "score": 0.1,
+   "ts": "2027-01-01T18:28:59.045246+00:00"
+  },
   "https://zenn.dev/runaiapi/articles/6f897d50bc03f8": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285752+00:00"
+  },
+  "https://zenn.dev/ryo_papa_eng/articles/6b90c0d56b7f06": {
+   "score": 1.65,
+   "ts": "2027-01-01T18:21:24.610116+00:00"
   },
   "https://zenn.dev/ryuhat/books/claude-projects-guide-2026": {
    "seeded": true,
@@ -412,6 +560,14 @@
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285818+00:00"
   },
+  "https://zenn.dev/suisei498/articles/4aa18a742a407b": {
+   "score": 1.75,
+   "ts": "2027-01-01T18:40:16.890100+00:00"
+  },
+  "https://zenn.dev/tenkei/articles/f38419c42e18ab": {
+   "skipped": "too_old",
+   "ts": "2027-01-01T18:04:08.304544+00:00"
+  },
   "https://zenn.dev/tesla/articles/574a35a0f75b0e": {
    "score": 1.65,
    "ts": "2027-01-01T13:36:22.177401+00:00"
@@ -432,9 +588,21 @@
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285767+00:00"
   },
+  "https://zenn.dev/tsumiki_works/articles/3d67f2eb4214f4": {
+   "score": 1.65,
+   "ts": "2027-01-01T18:29:42.701237+00:00"
+  },
+  "https://zenn.dev/uzuraming/articles/6ab0020e1b6438": {
+   "score": 1.75,
+   "ts": "2027-01-01T18:36:30.083755+00:00"
+  },
   "https://zenn.dev/vasreno/articles/c93ac52d972655": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285795+00:00"
+  },
+  "https://zenn.dev/vincent_dev/articles/95e8a011f4a711": {
+   "score": 0.8,
+   "ts": "2027-01-01T18:42:31.891018+00:00"
   },
   "https://zenn.dev/voidlog/articles/a2a54803f7c1ed": {
    "seeded": true,
@@ -444,6 +612,10 @@
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285804+00:00"
   },
+  "https://zenn.dev/wjsghk7664/articles/cecec15bd6ae95": {
+   "score": 2.0,
+   "ts": "2027-01-01T18:22:51.834292+00:00"
+  },
   "https://zenn.dev/wjsghk7664/articles/e5605c23058ba5": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285816+00:00"
@@ -451,6 +623,10 @@
   "https://zenn.dev/xblacktea/articles/24784d376b67d6": {
    "seeded": true,
    "ts": "2027-01-01T01:50:45.285737+00:00"
+  },
+  "https://zenn.dev/yieldspace/articles/b8edf85f257309": {
+   "score": 1.75,
+   "ts": "2027-01-01T18:28:15.212534+00:00"
   },
   "https://zenn.dev/yoshinn/articles/lora-zenn-article": {
    "score": 1.05,
@@ -531,6 +707,22 @@
   "tag:qiita.com,2005:PublicArticle/2348425": {
    "score": 0.85,
    "ts": "2027-01-01T12:49:28.575635+00:00"
+  },
+  "tag:qiita.com,2005:PublicArticle/2348524": {
+   "score": 1.75,
+   "ts": "2027-01-01T18:08:02.476011+00:00"
+  },
+  "tag:qiita.com,2005:PublicArticle/2348549": {
+   "score": 1.25,
+   "ts": "2027-01-01T18:07:02.313060+00:00"
+  },
+  "tag:qiita.com,2005:PublicArticle/2348560": {
+   "score": 0.15,
+   "ts": "2027-01-01T18:06:46.319255+00:00"
+  },
+  "tag:qiita.com,2005:PublicArticle/2348567": {
+   "score": 0.01,
+   "ts": "2027-01-01T18:05:53.757007+00:00"
   }
  }
 }

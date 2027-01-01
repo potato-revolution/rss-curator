@@ -1,0 +1,10 @@
+# 購読するRSS/AtomフィードのURLを並べる
+# 例(コメントを外せば使えます):
+feeds:
+  # - https://blog.cloudflare.com/rss/
+  # - https://aws.amazon.com/jp/blogs/news/feed/
+  # - https://github.blog/feed/
+  # - https://engineering.fb.com/feed/
+  # - https://netflixtechblog.com/feed
+  # - https://zenn.dev/feed
+  - https://blog.cloudflare.com/rss/

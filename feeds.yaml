@@ -1,10 +1,11 @@
 # 購読するRSS/AtomフィードのURLを並べる
-# 例(コメントを外せば使えます):
 feeds:
-  # - https://blog.cloudflare.com/rss/
-  # - https://aws.amazon.com/jp/blogs/news/feed/
-  # - https://github.blog/feed/
-  # - https://engineering.fb.com/feed/
-  # - https://netflixtechblog.com/feed
-  # - https://zenn.dev/feed
-  - https://blog.cloudflare.com/rss/
+  # Zenn(トピック別)
+  - https://zenn.dev/topics/claude/feed
+  - https://zenn.dev/topics/ai/feed
+  - https://zenn.dev/topics/llm/feed
+  # Qiita(タグ別)
+  - https://qiita.com/tags/claude/feed
+  - https://qiita.com/tags/ai/feed
+  # はてなブックマーク(キーワード検索、3ユーザー以上)
+  - https://b.hatena.ne.jp/search/text?q=Claude&users=3&mode=rss

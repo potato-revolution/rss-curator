@@ -1,0 +1,396 @@
+{
+ "processed": {
+  "https://affilife.org/ai/remotesaki-syoubu/": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285851+00:00"
+  },
+  "https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285879+00:00"
+  },
+  "https://blog.yuuk.io/entry/2026/retrospective2026": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285841+00:00"
+  },
+  "https://chimolog.co/bestbuy-2026/": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285842+00:00"
+  },
+  "https://claude.ai/artifact/NVpC3A4ZteX7WCohnT2KnF": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285887+00:00"
+  },
+  "https://dominion525.hatenablog.jp/entry/2026/12/30/212817": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285875+00:00"
+  },
+  "https://forbesjapan.com/articles/detail/110249": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285880+00:00"
+  },
+  "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285861+00:00"
+  },
+  "https://gigazine.net/news/20261231-crawl4ai/": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285856+00:00"
+  },
+  "https://github.com/Cloto-dev/CPersona": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285888+00:00"
+  },
+  "https://github.com/poteto/brainmaxxing": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285864+00:00"
+  },
+  "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285891+00:00"
+  },
+  "https://japan.cnet.com/article/35257159/": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285865+00:00"
+  },
+  "https://kai-you.net/article/97592": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285884+00:00"
+  },
+  "https://kazeto.jp/2026/12/30/vol-013-%E4%BB%8A%E3%80%81ai%E9%96%8B%E7%99%BA%E3%81%A7%E8%B5%B7%E3%81%93%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%E2%94%80%E2%94%80anthropic%E5%86%85%E9%83%A8%E3%83%A2%E3%83%87%E3%83%AB/": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285869+00:00"
+  },
+  "https://kenbunroku.github.io/kohaku-age/": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285838+00:00"
+  },
+  "https://machine.hatenablog.jp/entry/AutoPlayGame": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285883+00:00"
+  },
+  "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285839+00:00"
+  },
+  "https://momomonga.itch.io/woodcock-crossing": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285877+00:00"
+  },
+  "https://mookie.hatenablog.com/entry/2026/12/31/225357": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285845+00:00"
+  },
+  "https://mq1.dev/entry/P3T88MOdMBMY": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285849+00:00"
+  },
+  "https://non117.com/entry/2026/12/31/040905": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285866+00:00"
+  },
+  "https://note.com/kudasai/n/n106c7c829ed3": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285892+00:00"
+  },
+  "https://note.com/morihiro_pm/n/n3cbdccb0aa15": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285858+00:00"
+  },
+  "https://note.com/suthio/n/n19184f0b19e5": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285859+00:00"
+  },
+  "https://note.com/teba_eleven/n/n33d4e23ac125": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285844+00:00"
+  },
+  "https://note.com/viz2k/n/naa78d24ee1a5": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285837+00:00"
+  },
+  "https://onishi.hatenablog.com/entry/2026/12/30/075137": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285893+00:00"
+  },
+  "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285846+00:00"
+  },
+  "https://qiita.com/magicant/items/bff8b34fe1d9093b020e": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285882+00:00"
+  },
+  "https://qiita.com/piijey/items/5e60a15028b305d2f285": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285885+00:00"
+  },
+  "https://qiita.com/poruruba/items/34ba8dc27a8dc79b8d35": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285889+00:00"
+  },
+  "https://realsound.jp/tech/2026/12/post-2628606.html": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285874+00:00"
+  },
+  "https://tenley.hatenablog.com/entry/2026/12/31/175151": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285852+00:00"
+  },
+  "https://www.yutorism.jp/entry/HatenaStarRanking2026": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285848+00:00"
+  },
+  "https://www.zaikei.co.jp/article/20261230/885046.html": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285868+00:00"
+  },
+  "https://zenn.dev/ai_kowaza_lab/articles/a09116837147cb": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285765+00:00"
+  },
+  "https://zenn.dev/ai_lab_0358/articles/gemini-extensions-gemini-md": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285778+00:00"
+  },
+  "https://zenn.dev/ai_mv_generator/articles/gemini-4-neon-vs-opus-5-5-ts-router-zenn-zenn": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285745+00:00"
+  },
+  "https://zenn.dev/aidocs/articles/6b8948e949556b": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285807+00:00"
+  },
+  "https://zenn.dev/aiwyl/articles/0368782a73d117": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285824+00:00"
+  },
+  "https://zenn.dev/arumi_works/articles/ai-added-features": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285726+00:00"
+  },
+  "https://zenn.dev/betteraitools/articles/91492e29c9d91a": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285801+00:00"
+  },
+  "https://zenn.dev/caplogue/articles/eb74f481f0c7c1": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285755+00:00"
+  },
+  "https://zenn.dev/chiba_d/articles/starting-small-software-factory": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285762+00:00"
+  },
+  "https://zenn.dev/codetech/articles/cb37cd6bfef590": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285815+00:00"
+  },
+  "https://zenn.dev/dungsilpapa/articles/cc444c9d114bd9": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285823+00:00"
+  },
+  "https://zenn.dev/eight_worknote/articles/ai-said-pass-21-of-29": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285757+00:00"
+  },
+  "https://zenn.dev/flashdatadev/articles/6211946bda79a5": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285743+00:00"
+  },
+  "https://zenn.dev/geocheck_tech/articles/geocheck-vol3": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285770+00:00"
+  },
+  "https://zenn.dev/haluyuki/articles/c4b61e7c312cf6": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285813+00:00"
+  },
+  "https://zenn.dev/haluyuki/articles/dots-duet-slack-20261231": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285741+00:00"
+  },
+  "https://zenn.dev/hatarakanai_ken/articles/aipw-weekly-20261231": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285798+00:00"
+  },
+  "https://zenn.dev/headwaters/articles/zenn-2026-security-review": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285788+00:00"
+  },
+  "https://zenn.dev/hideokamoto/books/build-your-own-mcp-server": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285728+00:00"
+  },
+  "https://zenn.dev/highreso/articles/fee29e1997b065": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285799+00:00"
+  },
+  "https://zenn.dev/holy_fox/articles/agent-swarm-message-board": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285854+00:00"
+  },
+  "https://zenn.dev/irisworlds/articles/5974eaa956fd46": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285783+00:00"
+  },
+  "https://zenn.dev/isamisushi/articles/597133d71880c6": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285873+00:00"
+  },
+  "https://zenn.dev/itoken_lab/articles/ai-explaining-with-analogies": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285749+00:00"
+  },
+  "https://zenn.dev/kirkban/articles/34ed47d15d6037": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285812+00:00"
+  },
+  "https://zenn.dev/konbu_love/articles/bd2b3319984820": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285775+00:00"
+  },
+  "https://zenn.dev/marcrevix/articles/ai-release-readiness": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285772+00:00"
+  },
+  "https://zenn.dev/mariosakata/articles/301c51d3ab5210": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285730+00:00"
+  },
+  "https://zenn.dev/masayan1126/books/ai-evals-promptfoo-guide": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285803+00:00"
+  },
+  "https://zenn.dev/matsushima_a/articles/day-092-reverse-api-engineer-hidden-api": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285793+00:00"
+  },
+  "https://zenn.dev/maura/articles/bfb40573952be3": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285747+00:00"
+  },
+  "https://zenn.dev/miyan/articles/ai-solo-org-ops-04-ai-scrum-team": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285791+00:00"
+  },
+  "https://zenn.dev/mokudesignworks/articles/hr-saas-ai-rule-checks": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285785+00:00"
+  },
+  "https://zenn.dev/neoai/articles/2832d92c146f4b": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285809+00:00"
+  },
+  "https://zenn.dev/nishimochi/articles/3c53e5e955cf1c": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285787+00:00"
+  },
+  "https://zenn.dev/noah33/articles/ai-era-personal-computer": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285796+00:00"
+  },
+  "https://zenn.dev/nozomi720/articles/minto-mcp-deploy-design": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285760+00:00"
+  },
+  "https://zenn.dev/oikon/articles/claude-code-2026": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285855+00:00"
+  },
+  "https://zenn.dev/runaiapi/articles/6f897d50bc03f8": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285752+00:00"
+  },
+  "https://zenn.dev/ryuhat/books/claude-projects-guide-2026": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285754+00:00"
+  },
+  "https://zenn.dev/sekaitools/articles/c10fe5389d8fa2": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285750+00:00"
+  },
+  "https://zenn.dev/shunshun0803/articles/ai-tcg-mock-3llms": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285806+00:00"
+  },
+  "https://zenn.dev/sk8jp/articles/baea906ebb8f50": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285710+00:00"
+  },
+  "https://zenn.dev/skenzo/articles/rag-factory-04-eval-system": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285820+00:00"
+  },
+  "https://zenn.dev/smartcamp/articles/ee8b50090c294b": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285862+00:00"
+  },
+  "https://zenn.dev/studysun/articles/3047dcc6cd166b": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285818+00:00"
+  },
+  "https://zenn.dev/think_node/articles/41fefabe02b7fc": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285768+00:00"
+  },
+  "https://zenn.dev/torcheees/articles/drawing-vlm-three-layer-needs-review": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285821+00:00"
+  },
+  "https://zenn.dev/tottoko_hamu/articles/2026-12-30-193000": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285767+00:00"
+  },
+  "https://zenn.dev/vasreno/articles/c93ac52d972655": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285795+00:00"
+  },
+  "https://zenn.dev/voidlog/articles/a2a54803f7c1ed": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285773+00:00"
+  },
+  "https://zenn.dev/watata7/articles/7709ee87c9e45d": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285804+00:00"
+  },
+  "https://zenn.dev/wjsghk7664/articles/e5605c23058ba5": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285816+00:00"
+  },
+  "https://zenn.dev/xblacktea/articles/24784d376b67d6": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285737+00:00"
+  },
+  "https://zenn.dev/yukichi1995/articles/hook-false-positives": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285776+00:00"
+  },
+  "tag:qiita.com,2005:PublicArticle/2344034": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285835+00:00"
+  },
+  "tag:qiita.com,2005:PublicArticle/2348018": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285830+00:00"
+  },
+  "tag:qiita.com,2005:PublicArticle/2348033": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285829+00:00"
+  },
+  "tag:qiita.com,2005:PublicArticle/2348054": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285834+00:00"
+  },
+  "tag:qiita.com,2005:PublicArticle/2348064": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285827+00:00"
+  },
+  "tag:qiita.com,2005:PublicArticle/2348070": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285833+00:00"
+  },
+  "tag:qiita.com,2005:PublicArticle/2348071": {
+   "seeded": true,
+   "ts": "2027-01-01T01:50:45.285831+00:00"
+  }
+ }
+}

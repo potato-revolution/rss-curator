@@ -191,8 +191,15 @@ def fetch_body_markdown(url: str, fallback_summary: str) -> str:
     return strip_html(fallback_summary)[:MAX_BODY_CHARS]
 
 
-def entry_id(entry) -> str:
-    return entry.get("id") or entry.get("link") or entry.get("title", "")
+def entry_keys(entry) -> list[str]:
+    """記事の同一性判定に使うキー。guid/idとリンクURLの両方を返す。
+    同じ記事が複数フィード(Zennの複数トピック、はてブ経由など)に現れても、
+    guidの形式が違ってもURLで照合できるように両方で管理する。"""
+    keys = []
+    for k in (entry.get("id"), entry.get("link")):
+        if k and k not in keys:
+            keys.append(k)
+    return keys
 
 
 def entry_datetime(entry):
@@ -239,6 +246,12 @@ def mark_processed(state: dict, eid: str, **extra):
     state["processed"][eid] = {"ts": datetime.now(timezone.utc).isoformat(), **extra}
 
 
+def mark_entry(state: dict, entry, **extra):
+    """記事をguid/idとリンクURLの両方のキーで処理済みにする。"""
+    for k in entry_keys(entry):
+        mark_processed(state, k, **extra)
+
+
 # ---------------------------------------------------------------- メイン
 
 def main() -> int:
@@ -261,8 +274,9 @@ def main() -> int:
     now = datetime.now(timezone.utc)
     min_dt = now - timedelta(days=MAX_AGE_DAYS)
 
-    # 新着エントリを集める
+    # 新着エントリを集める(処理済み・同一実行内の重複は除外)
     candidates = []
+    seen_this_run: set[str] = set()
     for feed_url in feed_urls:
         print(f"フィード取得: {feed_url}")
         parsed = feedparser.parse(feed_url)
@@ -270,15 +284,20 @@ def main() -> int:
             print(f"  取得失敗: {getattr(parsed, 'bozo_exception', '')}", file=sys.stderr)
             continue
         for entry in parsed.entries:
-            eid = entry_id(entry)
-            if not eid or eid in state["processed"]:
+            keys = entry_keys(entry)
+            if not keys:
                 continue
+            if any(k in state["processed"] for k in keys):
+                continue
+            if any(k in seen_this_run for k in keys):
+                continue  # 別フィードに同じ記事があった(重複)
+            seen_this_run.update(keys)
             candidates.append(entry)
 
     if first_run:
         # 初回は過去記事の洪水を避けるため、既存エントリを既読扱いにして終わる
         for entry in candidates:
-            mark_processed(state, entry_id(entry), seeded=True)
+            mark_entry(state, entry, seeded=True)
         save_state(state)
         print(f"初回実行: 既存の {len(candidates)} 件を既読として登録しました。"
               "次回以降の新着から判定します。")
@@ -289,7 +308,7 @@ def main() -> int:
     for entry in candidates:
         dt = entry_datetime(entry)
         if dt is not None and dt < min_dt:
-            mark_processed(state, entry_id(entry), skipped="too_old")
+            mark_entry(state, entry, skipped="too_old")
         else:
             fresh.append((dt or now, entry))
     fresh.sort(key=lambda x: x[0], reverse=True)
@@ -306,7 +325,7 @@ def main() -> int:
             body_md = fetch_body_markdown(link, entry.get("summary", ""))
             if len(body_md) < 100:
                 print("    本文がほぼ取得できなかったためスキップ(既読化)")
-                mark_processed(state, entry_id(entry), skipped="no_body")
+                mark_entry(state, entry, skipped="no_body")
                 continue
 
             score, reason = judge(criteria, title, body_md)
@@ -319,7 +338,7 @@ def main() -> int:
                 notify_slack(title, link, score, bullets)
                 notified += 1
 
-            mark_processed(state, entry_id(entry), score=round(score, 3))
+            mark_entry(state, entry, score=round(score, 3))
     except RateLimited as e:
         # レート制限で打ち切り。処理済み分は保存し、残りは次回に回す
         print(f"レート制限のため今回はここまで: {e}", file=sys.stderr)

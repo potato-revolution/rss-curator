@@ -7,5 +7,5 @@ feeds:
   # Qiita(タグ別)
   - https://qiita.com/tags/claude/feed
   - https://qiita.com/tags/ai/feed
-  # はてなブックマーク(キーワード検索、3ユーザー以上)
-  - https://b.hatena.ne.jp/search/text?q=Claude&users=3&mode=rss
+  # はてなブックマーク(キーワード検索、5ユーザー以上)
+  - https://b.hatena.ne.jp/search/text?q=Claude&users=5&mode=rss
